@@ -4,8 +4,6 @@ A better instruction following video generation model based on the anti-drifting
 
 ## Overview
 
-The original `demo_gradio_original.py` provides an interactive Gradio UI for single-image-to-video generation using inverted anti-drifting sampling. This project adapts that pipeline into a scriptable, non-interactive workflow with two key additions:
-
 1. **GPT-based prompt decomposition** — decomposes a complex video prompt into atomic action segments using OpenAI's API.
 2. **First-to-last image anchoring** — generates video that transitions between a start image and an end image (generated or provided), using both as anchors during diffusion.
 
